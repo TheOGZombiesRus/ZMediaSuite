@@ -2,7 +2,7 @@
 
 Organize multilingual shows and movies, find missing episodes and compare duplicates before moving anything.
 
-**[Try the browser demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)** · **[Install for Windows 64-bit](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.16/ZMediaSuite-v2.0.0-beta.16-Windows-x64-Setup.exe)** · [All downloads](Downloads/) · [Upgrade guide](docs/Maintenance.md)
+**[Try the browser demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)** · **[Install for Windows 64-bit](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Setup.exe)** · [All downloads](Downloads/) · [Upgrade guide](docs/Maintenance.md)
 
 ## Start sorting
 
@@ -16,7 +16,7 @@ Organize multilingual shows and movies, find missing episodes and compare duplic
 
 ## Connections
 
-Open **Settings → Connections** to visit supported services in your browser. Use **Import & export** for MyAnimeList list authorization. [Connection help](docs/Connections.md) · [Network limits](docs/Network-limits.md)
+Open **Settings → Connections** for desktop apps. Import MyAnimeList lists in **Processing → Screenshots & text** or find Spotify playlists in **Music**. [Connection help](docs/Connections.md) · [Network limits](docs/Network-limits.md)
 
 ## More
 
