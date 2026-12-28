@@ -1,0 +1,31 @@
+node_modules/
+runtime/
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+*.sqlite3*
+*.db*
+.zmediasuite/
+anime-titles.dat.gz
+.env
+.env.*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+ZMediaSuite Data/
+.ZMediaSuite Recovery/
+installed.flag
+ZMediaSuite-*.json
+ZMediaSuite-*.csv
+*.exe
+
+mal.client
+mal-*.tmp
+*private.json
+.active.lock
+
+!resources/catalog/community-v1.db
+*.building
