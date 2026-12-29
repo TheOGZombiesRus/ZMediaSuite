@@ -1,18 +1,27 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
+<link rel="icon" href="orbit.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Z Media Suite · Practice library</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#292357,transparent 50%),#0b101c;color:#eef3ff;font:16px/1.5 system-ui;min-height:100vh}main{max-width:930px;margin:auto;padding:5vw 18px}header,article,footer,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;color:#76f6ce;letter-spacing:.07em}h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.045em;line-height:1.06;margin-bottom:12px}p,small{color:#b8c7de}section{border-radius:18px;background:#131f33;border:1px solid #34445e;padding:18px;margin:22px 0}h2{font-size:19px;margin:0 0 12px}article{padding:14px 10px 14px 15px;margin-top:7px;border-radius:8px;background:#0d1626;border-left:4px solid #c6a669}article[data-mark=Keep]{border-color:#6de7be}article[data-mark=Reject]{border-color:#f68998}article div{flex:1;min-width:180px}button,select,a{border:1px solid #465673;border-radius:9px;padding:10px 14px;font:inherit;background:#1c2b43;color:white;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#76f6ce}button.primary{background:#74edc6;color:#0c1724;font-weight:650}button:disabled{opacity:.55;cursor:default}b{color:#74edc6}footer{justify-content:space-between}small{display:block}.bar{margin-top:24px}
 </style>
 <main>
-<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R2</small></header>
+<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R3</small></header>
 <p><a href="../">← Z Media Suite</a></p><h1>Find the missing episode</h1>
 <p>One series, three spellings. Compare alternate releases and decide which copies to keep. This exercise uses fictional file records and never reads your drives.</p>
 <div class="bar"><button class="primary" id="add">Add episode 2</button><span id="status" role="status"></span></div>
 <section><h2>Is It Wrong to Try to Pick Up Girls in a Dungeon?</h2><small id="gap"></small><div id="series"></div></section>
 <section><h2>New Initial D Movie</h2><small>Three movies · Only Legend 2 has two copies. Compare resolution, bitrate, audio and duration.</small><div id="films"></div></section>
+<section id="room">
+  <h2>Practice a watch party</h2>
+  <small>Simulation only · no video, accounts or network connection. Try the jumps, then see who wins a split vote.</small>
+  <div class="bar"><b id="stamp">10:00</b><input id="seek" aria-label="Practice timeline" type="range" style="accent-color:#74edc6;flex:1" min="0" max="1440" value="600"><span>24:00</span></div>
+  <div class="bar" id="steps"></div>
+  <div class="bar"><button id="pair">1–1 · Host votes yes</button><button id="four">2–2 · Try first claim</button><button hidden class="primary" id="claim">Claim timeline</button></div>
+  <p id="decision" role="status">With two viewers the host breaks a tie. Larger groups can enable first claim in Playback.</p>
+</section>
 <footer><button id="reset">Reset practice</button><a href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads" target="_blank" rel="noopener">Get the desktop suite ↗</a></footer>
 <p>Use the same browser to resume. Private browsing or clearing site data can erase your progress.</p>
 </main>
@@ -52,7 +61,37 @@ function render(){
  $('status').textContent=count+' reviewed · '+msg
 }
 $('add').onclick=()=>{state.found=true;render()}
-$('reset').onclick=()=>{if(confirm('Clear just this practice set?')){state={marks:{}};render()}}
+$('reset').onclick=()=>{if(confirm('Clear just this practice set?')){state={marks:{}};position(600);roomResult("Practice reset.");render()}}
 render()
+let countdown=0
+function position(n){
+ const t=Math.max(0,Math.min(1440,n))
+ $('seek').value=t
+ $('stamp').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0')
+}
+$('seek').oninput=()=>position(+$('seek').value)
+for(const n of [-60,-30,-15,-5,5,15,30,60]){
+ const button=document.createElement('button')
+ button.textContent=(n<0?'−':'+')+(Math.abs(n)===60?'1 min':Math.abs(n)+' s')
+ button.onclick=()=>position(+$('seek').value+n)
+ $('steps').append(button)
+}
+function roomResult(msg){
+ clearInterval(countdown)
+ $('claim').hidden=true
+ $('decision').textContent=msg
+}
+$('pair').onclick=()=>{position(+$('seek').value+15);roomResult('The host voted yes on a +15 s jump. The guest disagreed. The timeline advanced 15 seconds.')}
+$('four').onclick=()=>{
+ roomResult('Two approve and two decline. First claim opens in 10 seconds.')
+ const start=Date.now()
+ countdown=setInterval(()=>{
+  const s=Math.floor((Date.now()-start)/1000)
+  if(s>=25){roomResult('No claim. The host keeps control.');return}
+  $('claim').hidden=s<10
+  $('decision').textContent=s<10?'Vote tied. First claim opens in '+(10-s)+' s.':'Claim a temporary turn within '+(25-s)+' s.'
+ },250)
+}
+$('claim').onclick=()=>roomResult('You claimed the timeline. Drag the slider to find your spot. In the desktop app, turns last 60 seconds by default.')
 </script>
 </html>

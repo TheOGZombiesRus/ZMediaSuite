@@ -2,9 +2,9 @@
 
 Find missing episodes across languages, compare duplicates and build watchlists.
 
-**[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/01-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/02-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · **[Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)**
+**[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/01-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/02-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · **[Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)** · [Practice a vote](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html#room)
 
-[![Try finding episode 2 in the DanMachi practice library](website/practice18.png)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
+[![Try finding episode 2 in the DanMachi practice library](website/practice19.png)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
 ## First scan
 
