@@ -1,25 +1,18 @@
 # Z Media Suite
 
-Organize multilingual shows and movies, find missing episodes and compare duplicates before moving anything.
+Find missing episodes across languages, compare duplicates and build watchlists.
 
-**[Try the browser demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)** · **[Install for Windows 64-bit](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Setup.exe)** · [All downloads](Downloads/) · [Upgrade guide](docs/Maintenance.md)
+**[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/01-ZMediaSuite-v2.0.0-beta.18-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/02-ZMediaSuite-v2.0.0-beta.18-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · **[Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)**
 
-## Start sorting
+[![Try finding episode 2 in the DanMachi practice library](website/practice18.png)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
-1. Install the 64-bit edition or extract the full portable ZIP and run **ZMediaSuite.exe**. Windows needs Microsoft WebView2.
-2. In **Guided setup**, enable **Full offline mode** to keep internet features off. For a first scan, choose **Preview every move**.
-3. Choose a library in **Settings → Storage**. In **Manage sources**, add only media folders. Exclude private folders and active downloads.
-4. Scan a backed-up test folder. Expand a title, check the match and correct episode numbers. **IC** marks a possible gap.
-5. Compare copies of the same installment. Check runtime, language and quality before choosing **Keep**. Review the destination before sorting. Quick moves can move eligible folders immediately.
+## First scan
 
-**Example** — DanMachi, Dungeon ni Deai wo Motomeru no wa Machigatteiru and ダンジョンに出会いを求めるのは間違っているだろうか can refer to the same series. Check the season before combining episodes.
+1. Choose **Preview every move** in Guided setup. Enable **Full offline mode** to disable online services.
+2. Set your destination in **Settings → Storage**. Add a backed-up media folder in **Manage sources**. Exclude private folders and active downloads.
+3. Scan and expand a match. **IC** flags a possible gap. Check seasons, language, runtime and quality before choosing **Keep**. Review the destination before moving files.
+4. Open **Playlists** and search for DanMachi to see its main story in release order. Use **Check new episodes** for watched shows linked to TVmaze.
 
-## Connections
+[Upgrades](docs/Maintenance.md) · [Connections](docs/Connections.md) · [Network limits](docs/Network-limits.md) · [Copyright](LICENSE) · [Credits](THIRD_PARTY.md)
 
-Open **Settings → Connections** for desktop apps. Import MyAnimeList lists in **Processing → Screenshots & text** or find Spotify playlists in **Music**. [Connection help](docs/Connections.md) · [Network limits](docs/Network-limits.md)
-
-## More
-
-[Copyright](LICENSE) · [Third-party notices](THIRD_PARTY.md)
-
-[Try the browser demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) · [Windows downloads](https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads)
+[Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · [Windows downloads](Downloads/)

@@ -1,5 +1,7 @@
 # Upgrade Z Media Suite
 
+Use **Settings → Maintenance → Check for updates** to check GitHub and open the matching download.
+
 ## Installed copy
 
 1. Close all copies, including browser-mode servers. Back up irreplaceable files.
@@ -10,7 +12,9 @@ If setup stops, close the app and check disk space. Check the installer details 
 
 ## Portable copy
 
-Extract the new ZIP into a fresh folder. Before opening the program, drag the old program folder onto **Upgrade or maintain.cmd** in the new folder. Check the profile count and press Enter to confirm the copy. Saved MyAnimeList client IDs are optional. Old practice data stays behind. Keep the original until you verify the new copy.
+Extract the ZIP to a new, empty folder. Close all copies. Run **Upgrade Portable.exe** in the new folder and select the old portable program folder. Confirm the profile copy. Verify your library before retiring the old folder. Browser sessions and saved credentials stay behind.
+
+Never unzip a portable edition over an installed copy. If you mixed them, preserve your profiles and repair Setup separately.
 
 ## Remove
 

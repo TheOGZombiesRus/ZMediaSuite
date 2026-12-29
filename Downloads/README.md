@@ -1,16 +1,14 @@
-# Windows downloads · 2.0.0-beta.17
+# Windows downloads · 2.0.0-beta.18
 
-**[Install for Windows 10 or 11 · 64-bit](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Setup.exe)** · [Upgrade instructions](../docs/Maintenance.md)
+**[01 · Install Full for Windows 10 or 11 x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/01-ZMediaSuite-v2.0.0-beta.18-Windows-x64-Setup.exe)** · Includes Python and FFmpeg. Recommended for everyday use.
 
-| Edition | 64-bit | 32-bit compatibility |
-|---|---|---|
-| Setup | [Installer with FFmpeg](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Setup.exe) | [Installer](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x86-Setup.exe) |
-| Portable | [Full ZIP](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Full.zip) · [Light ZIP](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-Portable.zip) | [Portable ZIP](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x86-Portable.zip) |
+| Edition | When to choose it |
+|---|---|
+| [02 · Portable Full x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/02-ZMediaSuite-v2.0.0-beta.18-Windows-x64-Full.zip) | Recommended for testing. Includes FFmpeg and scene comparison. |
+| [03 · Portable Light x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/03-ZMediaSuite-v2.0.0-beta.18-Windows-x64-Portable.zip) | Smaller download without FFmpeg. |
+| [04 · Setup x86](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/04-ZMediaSuite-v2.0.0-beta.18-Windows-x86-Setup.exe) · [05 · Portable x86](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/05-ZMediaSuite-v2.0.0-beta.18-Windows-x86-Portable.zip) | 32-bit compatibility only, without FFmpeg. |
+| [06 · Optional FFmpeg and FFprobe x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/06-Optional-Windows-x64-FFmpeg.zip) | Decoder pack only for Light. [Official FFmpeg downloads](https://ffmpeg.org/download.html) |
 
-Extract the entire portable ZIP before running **ZMediaSuite.exe**. Python is included. The desktop window requires [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). These beta builds are unsigned.
+Extract the whole portable ZIP. Run **ZMediaSuite.exe** for a new library or **Upgrade Portable.exe** to bring over an old one. Use a fresh folder. All editions require [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) and are unsigned.
 
-Only the light 64-bit edition needs the [optional FFmpeg pack](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-Windows-x64-FFmpeg.zip) for scene comparisons. Drag the pack onto **Upgrade or maintain.cmd**.
-
-[SHA-256 checksums](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.17/ZMediaSuite-v2.0.0-beta.17-SHA256.txt) · [Try the demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
-
-[Previous Windows release · beta.16](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/tag/v2.0.0-beta.16)
+[Upgrade guide](../docs/Maintenance.md) · [Checksums](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.18/ZMediaSuite-v2.0.0-beta.18-SHA256.txt) · [Try the demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
