@@ -4,14 +4,15 @@ Find missing episodes across languages, compare duplicates and build watchlists.
 
 [![Try the live demo in your browser](website/try-live.svg)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
-**[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.21/01-ZMediaSuite-v2.0.0-beta.21-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.21/02-ZMediaSuite-v2.0.0-beta.21-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
+**[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/02-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
 
 [![Try finding episode 2 in the DanMachi practice library](website/practice19.png)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
 ## First scan
 
 1. Choose **Preview every move** in Guided setup. Enable **Full offline mode** to disable online services.
-2. Open **Scan folders → Add scan folder → Quick scan now**. Choose **Match videos and companions** to leave unknown files behind. No destination needed. Review private folder exclusions in **Settings → Storage** first.
+2. Open **Scan folders → Add scan folder → Quick scan now**. Choose **Match videos and companions** to leave unknown files behind. No destination needed. Only add folders you want to exclude under **Settings → Storage → Manual scan exclusions**.
+   - Rescan to see new and changed files. DVD rips use the movie folder name. Full scan adds stream details. **Stop & keep results** retains the last complete pass.
 3. Expand a match. Choose **More scan modes** to read streams or look up uncertain titles online. **IC** flags a possible gap. Check seasons, language, runtime and quality before choosing **Keep**. Choose **Settings → Storage → Copy and verify** to keep originals.
    - Beside unfinished downloads, include completed files once or skip and continue. Moving files can interrupt seeding. Locked releases stay put.
 4. Open **Playlists** and search for DanMachi to see its main story in release order. Use **Check new episodes** for watched shows linked to TVmaze.
