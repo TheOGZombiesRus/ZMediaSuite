@@ -214,6 +214,13 @@
       .cta.try:hover{background:#b8ffe9}
       footer{flex-wrap:wrap;gap:16px}
       a:focus-visible{outline:3px solid #80f4d4;outline-offset:4px}
+      .actions{align-items:center}
+      .actions .cta.try,footer .cta.try{background:linear-gradient(110deg,#64f4be,#8deeff);color:#091b30;font-weight:800;font-size:19px;box-shadow:0 0 0 3px #65fbd733,0 8px 30px #33eaca30;padding:16px 22px}
+      .actions .cta:not(.try){background:#0e1732dc;border:1px solid #7e83ae;color:white}
+      .navDemo{color:#7ef8d1;padding:8px 13px;border:1px solid currentColor;border-radius:10px}
+      .demoNote{display:block;color:#d2e2ef;font-size:14px;margin:12px 0 0}
+      .actions .try:hover,footer .try:hover{filter:brightness(1.12)}
+      @media(max-width:780px){nav{gap:12px}header{position:relative}header> a{font-size:17px}.navDemo{position:absolute;right:0;top:23px;font-size:13px;padding:6px 9px}nav{width:100%}.actions .cta{text-align:center;width:100%;box-sizing:border-box}.hero{padding-top:42vw}}
     </style>
   </head>
   <body>
@@ -222,6 +229,7 @@
       <nav>
         <a href="#features">Features</a><a href="./website/credits.html">Built with</a><a href="#privacy">Privacy</a
         ><a href="https://github.com/TheOGZombiesRus/ZMediaSuite">GitHub</a>
+        <a class="navDemo" href="./website/demo.html">▶ Try demo</a>
       </nav>
     </header>
     <main>
@@ -232,14 +240,14 @@
           height="724"
           alt="A zombie astronaut floating through a purple galaxy"
         />
-        <small>By ZombiesRuS · v2.0.0-beta.19</small>
+        <small>By ZombiesRuS · v2.0.0-beta.20</small>
         <h1>Z Media Suite</h1>
         <p>
           Bring multilingual anime, movies and personal media together across
           drives. Keep the original files, artwork and extras in their folders.
         </p>
-        <div class="actions"><a class="cta try" href="./website/demo.html">▶ Try the browser demo</a>
-        <a class="cta" href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">Downloads</a></div>
+        <div class="actions"><a class="cta try" href="./website/demo.html">▶ &nbsp;Try the live demo &nbsp;↗</a>
+        <a class="cta" href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">Downloads</a></div><span class="demoNote">Practice in your browser. No install, sign-in or drive access.</span>
       </div>
       <section id="features" class="features" aria-label="Features">
         <div>
@@ -271,7 +279,7 @@
         <h2>Start with a small collection</h2>
         <div>
           <p>
-            <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/01-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Setup.exe">Full Setup x64 with FFmpeg</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.19/02-ZMediaSuite-v2.0.0-beta.19-Windows-x64-Full.zip">Portable Full x64 · testing</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">All downloads and checksums</a>
+            <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.20/01-ZMediaSuite-v2.0.0-beta.20-Windows-x64-Setup.exe">Full Setup x64 with FFmpeg</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.20/02-ZMediaSuite-v2.0.0-beta.20-Windows-x64-Full.zip">Portable Full x64 · testing</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">All downloads and checksums</a>
           </p>
           <p>Try the DanMachi demo to find a missing episode across three spellings without accessing your drives.</p>
           <p>
@@ -284,8 +292,8 @@
             >.
           </p>
           <p>
-            Try a backed-up folder first. Check the title and destination before
-            choosing <strong>Sort ready</strong>. Eligible local folders move
+            Start with <strong>Scan folders → Quick scan now</strong>. No library destination needed. To keep originals, choose <strong>Copy and verify</strong> in Settings → Storage. Check the title and destination before
+            choosing <strong>Sort ready</strong>. In Move mode, eligible local folders move
             immediately. Turn off quick moves in Settings → General to preview
             every transfer. Transfers to other drives and network shares require
             confirmation.
@@ -320,7 +328,7 @@
       </section>
     </main>
     <footer>
-      <a class="cta try" href="./website/demo.html">▶ Try the browser demo</a>
+      <a class="cta try" href="./website/demo.html">▶ &nbsp;Try the live demo &nbsp;↗</a>
       <span>© 2026 TheOGZombiesRus · Universal sorting. Undead charm.</span
       ><a
         href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/LICENSE"
