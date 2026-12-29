@@ -12,6 +12,7 @@ Find missing episodes across languages, compare duplicates and build watchlists.
 2. Set your destination in **Settings → Storage**. Add a backed-up media folder in **Manage sources**. Exclude private folders and active downloads.
 3. Scan and expand a match. **IC** flags a possible gap. Check seasons, language, runtime and quality before choosing **Keep**. Review the destination before moving files.
 4. Open **Playlists** and search for DanMachi to see its main story in release order. Use **Check new episodes** for watched shows linked to TVmaze.
+5. Set **Settings → Playback → Watch order** or override it on a title. Use **Suggest online order** in Playlists to compare air dates with numbering. Autoplay pauses at detected conflicts by default.
 
 [Upgrades](docs/Maintenance.md) · [Connections](docs/Connections.md) · [Network limits](docs/Network-limits.md) · [Copyright](LICENSE) · [Credits](THIRD_PARTY.md)
 
