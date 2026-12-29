@@ -18,12 +18,12 @@ The machine-readable derivative is distributed in full in `resources/catalog/ani
 
 ## Software and art
 
-React, React DOM, Scheduler, Lucide React and the Inter font are accompanied by license notices in `licenses/`. The Windows builds include the Python Software Foundation's embeddable CPython 3.13.12 distribution with a local module path adjustment, plus pymediainfo 8.0.0 and the bundled MediaInfo library. Their notices are in `runtime/LICENSE.txt`, `runtime/pymediainfo-8.0.0.dist-info/licenses/LICENSE` and `runtime/pymediainfo/License.html`. External ffprobe is optional and is not bundled. Header and illustrative sample tiles are AI-generated artwork for this project. Tiles are illustrative placeholders, not official posters.
+React, React DOM, Scheduler, Lucide React and the Inter font are accompanied by license notices in `licenses/`. The Windows builds include the Python Software Foundation's embeddable CPython 3.13.12 distribution with a local module path adjustment, plus pymediainfo 8.0.0 and the bundled MediaInfo library. Their notices are in `runtime/LICENSE.txt`, `runtime/pymediainfo-8.0.0.dist-info/licenses/LICENSE` and `runtime/pymediainfo/License.html`. FFprobe is included in Full x64 and the optional decoder pack. Header and illustrative sample tiles are AI-generated artwork for this project. Tiles are illustrative placeholders, not official posters.
 
 
-The Windows builds also contain [psutil](https://github.com/giampaolo/psutil) under its BSD license in `runtime/psutil-7.2.2.dist-info/LICENSE` on x64 and `runtime/psutil-7.0.0.dist-info/LICENSE` on x86. NSIS compiles the per-user installers. External players and FFmpeg are optional user-installed tools. The MIT license in this project covers original application code only. Third-party content and data retain their own licenses.
+The Windows builds also contain [psutil](https://github.com/giampaolo/psutil) under its BSD license in `runtime/psutil-7.2.2.dist-info/LICENSE` on x64 and `runtime/psutil-7.0.0.dist-info/LICENSE` on x86. NSIS compiles the per-user installers. External players are optional. Original application code is governed by LICENSE. Third-party content and data retain their own licenses.
 
-## New in 2.0.0-beta.1
+## Screenshot recognition and desktop window
 
 - [Tesseract.js](https://github.com/naptha/tesseract.js) and Tesseract.js Core are distributed under Apache 2.0, with notices in licenses/tesseract.js.md and licenses/tesseract-core.txt. The English and Japanese trained data from [Tesseract](https://github.com/tesseract-ocr/tessdata_fast) are included via @tesseract.js-data/eng and @tesseract.js-data/jpn, 4.0.0_best_int. These OCR resources run locally.
 - Windows packages contain Microsoft WebView2 SDK 1.0.3351.48 redistributable libraries. See licenses/WebView2-License.txt and licenses/WebView2-Notice.txt in Windows distributions. Windows supplies or separately installs the Evergreen Runtime. External applications remain subject to their publishers’ terms.

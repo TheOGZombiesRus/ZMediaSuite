@@ -14,6 +14,6 @@ Find missing episodes across languages, compare duplicates and build watchlists.
 4. Open **Playlists** and search for DanMachi to see its main story in release order. Use **Check new episodes** for watched shows linked to TVmaze.
 5. Set **Settings → Playback → Watch order** or override it on a title. Use **Suggest online order** in Playlists to compare air dates with numbering. Autoplay pauses at detected conflicts by default.
 
-[Upgrades](docs/Maintenance.md) · [Connections](docs/Connections.md) · [Network limits](docs/Network-limits.md) · [Copyright](LICENSE) · [Credits](THIRD_PARTY.md)
+[Upgrades](docs/Maintenance.md) · [Connections](docs/Connections.md) · [Network limits](docs/Network-limits.md) · [Copyright](LICENSE) · [Built with](https://theogzombiesrus.github.io/ZMediaSuite/website/credits.html) · [Notices](THIRD_PARTY.md)
 
 [Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · [Windows downloads](Downloads/)
