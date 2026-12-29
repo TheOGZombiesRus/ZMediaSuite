@@ -8,6 +8,8 @@ The machine-readable derivative is distributed in full in `resources/catalog/ani
 
 ## External services
 
+- [Brave Search](https://brave.com/search/api/) is optional for inline links. A user-supplied API key and permission are required. Chiaki and Anime Filler Guide open externally. Movie highlights use the bundled Anime Offline Database median scores.
+
 - [MyAnimeList official API](https://myanimelist.net/apiconfig/references/api/v2) is optional. Its use is subject to the account's API agreement and [site terms](https://myanimelist.net/about/terms_of_use). No API credentials are supplied.
 - Additional series data, where chosen, is from [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Z Media Suite projects titles, years, aliases and identifiers, maps some regional aliases to languages and links each record to its source. Redistributed adaptations of that material must retain attribution and applicable share-alike terms.
 - [MyMemory by Translated](https://mymemory.translated.net/) supplies individual translation suggestions on request under its [terms](https://mymemory.translated.net/terms-and-conditions) and [usage limits](https://mymemory.translated.net/doc/usagelimits.php). No bulk translator or resale of the API is included.
