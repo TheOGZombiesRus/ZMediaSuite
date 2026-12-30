@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Z Media Suite · Practice library</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#292357,transparent 50%),#0b101c;color:#eef3ff;font:16px/1.5 system-ui;min-height:100vh}main{max-width:930px;margin:auto;padding:5vw 18px}header,article,footer,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;color:#76f6ce;letter-spacing:.07em}h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.045em;line-height:1.06;margin-bottom:12px}p,small{color:#b8c7de}section{border-radius:18px;background:#131f33;border:1px solid #34445e;padding:18px;margin:22px 0}h2{font-size:19px;margin:0 0 12px}article{padding:14px 10px 14px 15px;margin-top:7px;border-radius:8px;background:#0d1626;border-left:4px solid #c6a669}article[data-mark=Keep]{border-color:#6de7be}article[data-mark=Reject]{border-color:#f68998}article div{flex:1;min-width:180px}button,select,a{border:1px solid #465673;border-radius:9px;padding:10px 14px;font:inherit;background:#1c2b43;color:white;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#76f6ce}button.primary{background:#74edc6;color:#0c1724;font-weight:650}button:disabled{opacity:.55;cursor:default}b{color:#74edc6}footer{justify-content:space-between}small{display:block}.bar{margin-top:24px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#292357,transparent 50%),#0b101c;color:#eef3ff;font:16px/1.5 system-ui;min-height:100vh}main{max-width:930px;margin:auto;padding:5vw 18px}header,article,footer,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;color:#76f6ce;letter-spacing:.07em}h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.045em;line-height:1.06;margin-bottom:12px}p,small{color:#b8c7de}section{border-radius:18px;background:#131f33;border:1px solid #34445e;padding:18px;margin:22px 0}h2{font-size:19px;margin:0 0 12px}article{padding:14px 10px 14px 15px;margin-top:7px;border-radius:8px;background:#0d1626;border-left:4px solid #c6a669}article[data-mark=Keep]{border-color:#6de7be}article[data-mark=Reject]{border-color:#f68998}article div{flex:1;min-width:min(180px,100%);overflow-wrap:anywhere}button,select,input,a{max-width:100%}input{min-width:80px}button,select,a{border:1px solid #465673;border-radius:9px;padding:10px 14px;font:inherit;background:#1c2b43;color:white;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#76f6ce}button.primary{background:#74edc6;color:#0c1724;font-weight:650}button:disabled{opacity:.55;cursor:default}b{color:#74edc6}footer{justify-content:space-between}small{display:block}.bar{margin-top:24px}
 </style>
 <main>
-<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R3</small></header>
+<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R4</small></header>
 <p><a href="../">← Z Media Suite</a></p><h1>Find the missing episode</h1>
-<p>One series, three spellings. Compare alternate releases and decide which copies to keep. This exercise uses fictional file records and never reads your drives.</p>
+<p>Add episode 2 with a translated title, then compare two copies of the same movie. These examples stay in your browser. No drive access.</p>
 <div class="bar"><button class="primary" id="add">Add episode 2</button><span id="status" role="status"></span></div>
-<section><h2>Is It Wrong to Try to Pick Up Girls in a Dungeon?</h2><small id="gap"></small><div id="series"></div></section>
-<section><h2>New Initial D Movie</h2><small>Three movies · Only Legend 2 has two copies. Compare resolution, bitrate, audio and duration.</small><div id="films"></div></section>
+<p><b>Keep</b> marks your preferred copy. <b>Reject</b> holds the whole release out of moves and renames in the app. <b>Unverified</b> clears your choice. Nothing here changes files.</p>
+<section><h2>Series 001</h2><small id="gap"></small><div id="series"></div></section>
+<section><h2>Film set 002</h2><small>Three movies · Only Part 2 has two copies. Compare resolution, bitrate, audio and duration.</small><div id="films"></div></section>
 <section id="room">
   <h2>Practice a watch party</h2>
   <small>Simulation only · no video, accounts or network connection. Try the jumps, then see who wins a split vote.</small>
@@ -30,13 +31,13 @@ const $=id=>document.getElementById(id),storageKey='zms.practice.v1'
 let state={marks:{}}
 try{const old=JSON.parse(localStorage.getItem(storageKey));if(old&&old.marks&&typeof old.marks==='object')state=old}catch{}
 const rows=[
-['s1','01','DanMachi','1080p · 24 min'],
-['s2','02','Dungeon ni Deai wo Motomeru no wa Machigatteiru','1080p · 24 min'],
-['s3','03','ダンジョンに出会いを求めるのは間違っているだろうか','720p · 24 min'],
-['m1','01','Legend 1 · Awakening','1080p · 62 min'],
-['m2a','02','Legend 2 · Racer','WEB · 720p · 3 Mbps · JP · 60 min'],
-['m2b','02','Legend 2 · Racer','Blu-ray · 1080p · 8 Mbps · EN + JP · 61 min'],
-['m3','03','Legend 3 · Dream','1080p · 60 min']]
+['s1','01','Series 001','1080p · 24 min'],
+['s2','02','Serie 001','1080p · 24 min'],
+['s3','03','シリーズ 001','720p · 24 min'],
+['m1','01','Part 1','1080p · 62 min'],
+['m2a','02','Part 2','WEB · 720p · 3 Mbps · JP · 60 min'],
+['m2b','02','Part 2','Disc · 1080p · 8 Mbps · EN + JP · 61 min'],
+['m3','03','Part 3','1080p · 60 min']]
 function render(){
  $('series').replaceChildren();$('films').replaceChildren()
  $('gap').textContent=state.found?'Practice set complete · 1, 2, 3':'IC · Missing episode 2 between 1 and 3'
