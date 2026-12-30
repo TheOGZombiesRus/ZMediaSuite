@@ -6,6 +6,8 @@ Find missing episodes across languages, compare duplicates and build watchlists.
 
 **Beta 22 is a public preview.** [Check test coverage and precautions](docs/Release-status.md) before organizing a collection.
 
+> **Spotify users** · Use **Settings → Connections** to open Spotify separately. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite.
+
 **[Install Full · Windows x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe)** · [Portable for testing](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/02-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Full.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
 
 [![Try finding episode 2 in the practice library](website/practice19.png)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)

@@ -2,10 +2,13 @@
 
 Open **Settings → Connections** to launch Discord, Steam or Spotify using the installed app’s current session. If the app is missing, use the website links. Facebook opens in your browser. Opening a service does not give Z Media Suite account access.
 
-## Use an existing OAuth access token
+## Spotify
+
+Use **Settings → Connections** to open Spotify separately. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite. Sign in and listen in Spotify. This shortcut is unofficial.
+
+## MyAnimeList access tokens
 
 - **Processing → Screenshots & text → Import from MyAnimeList** previews up to 500 titles from the selected list. Review before saving.
-- **Music → Find music online → Spotify** lists up to 20 playlists. Private playlists need the `playlist-read-private` permission.
 
 Use only an access token issued for the selected service. The field clears after submission. Clear your clipboard if you copied the token.
 

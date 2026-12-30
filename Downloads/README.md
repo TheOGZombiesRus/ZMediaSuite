@@ -1,5 +1,7 @@
 # Windows downloads · 2.0.0-beta.22
 
+> **Spotify users** · Use **Settings → Connections** to open Spotify separately. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite.
+
 **[01 · Install Full for Windows 10 or 11 x64](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe)** · Includes Python and FFmpeg. Unsigned public preview. [See test coverage and precautions](../docs/Release-status.md).
 
 | Edition | When to choose it |
