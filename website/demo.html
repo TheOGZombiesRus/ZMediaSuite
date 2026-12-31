@@ -6,15 +6,17 @@
 <title>Z Media Suite · Practice library</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#292357,transparent 50%),#0b101c;color:#eef3ff;font:16px/1.5 system-ui;min-height:100vh}main{max-width:930px;margin:auto;padding:5vw 18px}header,article,footer,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;color:#76f6ce;letter-spacing:.07em}h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.045em;line-height:1.06;margin-bottom:12px}p,small{color:#b8c7de}section{border-radius:18px;background:#131f33;border:1px solid #34445e;padding:18px;margin:22px 0}h2{font-size:19px;margin:0 0 12px}article{padding:14px 10px 14px 15px;margin-top:7px;border-radius:8px;background:#0d1626;border-left:4px solid #c6a669}article[data-mark=Keep]{border-color:#6de7be}article[data-mark=Reject]{border-color:#f68998}article div{flex:1;min-width:min(180px,100%);overflow-wrap:anywhere}button,select,input,a{max-width:100%}input{min-width:80px}button,select,a{border:1px solid #465673;border-radius:9px;padding:10px 14px;font:inherit;background:#1c2b43;color:white;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#76f6ce}button.primary{background:#74edc6;color:#0c1724;font-weight:650}button:disabled{opacity:.55;cursor:default}b{color:#74edc6}footer{justify-content:space-between}small{display:block}.bar{margin-top:24px}
+.path{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.path a{padding:8px 12px;border:1px solid #42516d;background:#172238;border-radius:10px;text-decoration:none;font-size:14px;font-weight:650}.demo{color:#85e8ca;font-size:12px;letter-spacing:.09em;text-transform:uppercase}#hint{font-size:14px;color:#c9c4ee}html{scroll-padding-top:24px}select{max-width:100%}article div{min-width:0}article small{white-space:normal}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ffe3a1;outline-offset:3px}
 </style>
 <main>
-<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R4</small></header>
+<header><strong>◉ &nbsp; Z MEDIA SUITE</strong><small>BROWSER DEMO &nbsp; / &nbsp; R5</small></header>
 <p><a href="../">← Z Media Suite</a></p><h1>Find the missing episode</h1>
 <p>Add episode 2 with a translated title, then compare two copies of the same movie. These examples stay in your browser. No drive access.</p>
-<div class="bar"><button class="primary" id="add">Add episode 2</button><span id="status" role="status"></span></div>
+<div class="path" aria-label="Practice steps"><a href="#seriesStep">1 &nbsp; Fill a gap</a><a href="#filmStep">2 &nbsp; Compare copies</a><a href="#room">3 &nbsp; Watch with friends</a></div>
+<div id="seriesStep" class="bar"><button class="primary" id="add">Add episode 2</button><span id="status" role="status"></span></div>
 <p><b>Keep</b> marks your preferred copy. <b>Reject</b> holds the whole release out of moves and renames in the app. <b>Unverified</b> clears your choice. Nothing here changes files.</p>
-<section><h2>Series 001</h2><small id="gap"></small><div id="series"></div></section>
-<section><h2>Film set 002</h2><small>Three movies · Only Part 2 has two copies. Compare resolution, bitrate, audio and duration.</small><div id="films"></div></section>
+<section><h2>Series 001 <span class="demo">Example</span></h2><small id="gap" aria-live="polite"></small><div id="series"></div></section>
+<section id="filmStep"><h2>Film set 002</h2><small>Three movies · Only Part 2 has two copies. Compare resolution, bitrate, audio and duration.</small><div id="films"></div><p id="hint" role="status"></p></section>
 <section id="room">
   <h2>Practice a watch party</h2>
   <small>Simulation only · no video, accounts or network connection. Try the jumps, then see who wins a split vote.</small>
@@ -59,6 +61,8 @@ function render(){
  }
  let msg='Session only · saving unavailable'
  try{localStorage.setItem(storageKey,JSON.stringify(state));msg='Saved on this device'}catch{}
+ const kept=['m2a','m2b'].filter(x=>state.marks[x]==='Keep')
+ $('hint').textContent=kept.length===2?'Both Part 2 releases are marked Keep. Their runtimes differ. Check for different cuts before removing either copy.':kept.length?'Part 2 marked Keep. Its runtime differs from the other copy by a minute. Parts 1 and 3 are separate movies.':'Try choosing Keep on one Part 2 copy. Look at runtime and audio as well as resolution.'
  $('status').textContent=count+' reviewed · '+msg
 }
 $('add').onclick=()=>{state.found=true;render()}

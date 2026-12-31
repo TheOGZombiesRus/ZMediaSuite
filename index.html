@@ -1,339 +1,96 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Z Media Suite · Multilingual media organizer</title>
-    <meta
-      name="description"
-      content="Sort multilingual anime and media libraries across local and network drives with Z Media Suite by ZombiesRuS."
-    />
-    <link rel="icon" href="./website/orbit.svg" />
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        color-scheme: dark;
-        background: #0c0d17;
-        color: #f6f6ff;
-        font:
-          17px/1.6 system-ui,
-          sans-serif;
-      }
-      body {
-        margin: 0;
-      }
-      header,
-      main,
-      footer {
-        width: min(1190px, 92%);
-        margin: auto;
-      }
-      header,
-      nav,
-      footer,
-      header a {
-        display: flex;
-        align-items: center;
-        gap: 22px;
-      }
-      header,
-      footer {
-        justify-content: space-between;
-        padding: 22px 0;
-        flex-wrap: wrap;
-      }
-      nav {
-        flex-wrap: wrap;
-      }
-      a {
-        color: #c7b6ff;
-        text-underline-offset: 4px;
-      }
-      a:hover {
-        color: white;
-      }
-      header a {
-        font-weight: 650;
-        text-decoration: none;
-        gap: 10px;
-      }
-      header > a {
-        color: white;
-        font-size: 20px;
-      }
-      header img {
-        width: 41px;
-      }
-      nav a,
-      footer,
-      small {
-        font-size: 15px;
-      }
-      .hero {
-        padding: clamp(42px, 6vw, 85px) 5%;
-        position: relative;
-        isolation: isolate;
-        border-radius: 22px;
-        overflow: hidden;
-        background: #100f29;
-      }
-      .hero img {
-        position: absolute;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: 60% center;
-        inset: 0;
-        z-index: -2;
-      }
-      .hero:before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(
-          90deg,
-          #090b20 0,
-          #090b20d9 32%,
-          transparent 72%
-        );
-        z-index: -1;
-      }
-      h1,
-      h2,
-      h3 {
-        letter-spacing: -0.04em;
-        line-height: 1.08;
-        margin: 0;
-      }
-      h1 {
-        font-size: clamp(40px, 5.6vw, 78px);
-        margin-top: 14px;
-      }
-      h2 {
-        font-size: clamp(30px, 3.3vw, 43px);
-      }
-      h3 {
-        font-size: 22px;
-      }
-      p,
-      footer {
-        color: #bec0d6;
-      }
-      p {
-        margin: 14px 0 0;
-        text-wrap: pretty;
-      }
-      .hero p {
-        max-width: min(46%, 480px);
-        font-size: clamp(17px, 1.58vw, 21px);
-        color: #ededff;
-        line-height: 1.5;
-      }
-      small {
-        font-weight: 650;
-        letter-spacing: 0.03em;
-        color: #c7b6ff;
-      }
-      .cta {
-        display: inline-block;
-        padding: 12px 22px;
-        margin-top: 27px;
-        background: #c5b2ff;
-        color: #150e29;
-        border-radius: 9px;
-        text-decoration: none;
-        font-weight: 700;
-      }
-      .cta:hover {
-        background: #e1d7ff;
-        color: #100920;
-      }
-      section {
-        padding: 60px 1%;
-        border-bottom: 1px solid #292a3e;
-      }
-      .features {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 42px;
-      }
-      .features h3 {
-        margin-top: 12px;
-      }
-      .split {
-        display: grid;
-        grid-template-columns: 1fr 1.7fr;
-        gap: 46px;
-      }
-      .split p:first-child {
-        margin-top: 0;
-      }
-      .split h2 {
-        max-width: 410px;
-      }
-      footer {
-        padding: 32px 0 50px;
-      }
-      @media (max-width: 780px) {
-        .features,
-        .split {
-          grid-template-columns: 1fr;
-          gap: 22px;
-        }
-        section {
-          padding: 38px 2%;
-        }
-        .hero {
-          padding: 46vw 6% 32px;
-        }
-        .hero img {
-          height: 54vw;
-          object-position: 87% center;
-        }
-        .hero:before {
-          background: linear-gradient(transparent 26vw, #100f29 54vw);
-        }
-        .hero p {
-          max-width: 100%;
-        }
-        header {
-          gap: 12px;
-        }
-        nav {
-          gap: 18px;
-        }
-        nav a {
-          font-size: 14px;
-        }
-      }
-      .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-      .actions .cta,footer .cta{margin:0}
-      .cta.try{background:#80f4d4;color:#071622}
-      .cta.try:hover{background:#b8ffe9}
-      footer{flex-wrap:wrap;gap:16px}
-      a:focus-visible{outline:3px solid #80f4d4;outline-offset:4px}
-      .actions{align-items:center}
-      .actions .cta.try,footer .cta.try{background:linear-gradient(110deg,#64f4be,#8deeff);color:#091b30;font-weight:800;font-size:19px;box-shadow:0 0 0 3px #65fbd733,0 8px 30px #33eaca30;padding:16px 22px}
-      .actions .cta:not(.try){background:#0e1732dc;border:1px solid #7e83ae;color:white}
-      .navDemo{color:#7ef8d1;padding:8px 13px;border:1px solid currentColor;border-radius:10px}
-      .demoNote{display:block;color:#d2e2ef;font-size:14px;margin:12px 0 0}
-      .actions .try:hover,footer .try:hover{filter:brightness(1.12)}
-      @media(max-width:780px){nav{gap:12px}header{position:relative}header> a{font-size:17px}.navDemo{position:absolute;right:0;top:23px;font-size:13px;padding:6px 9px}nav{width:100%}.actions .cta{text-align:center;width:100%;box-sizing:border-box}.hero{padding-top:42vw}}
-    </style>
-  </head>
-  <body>
-    <header>
-      <a href="./"><img src="./website/orbit.svg" alt="" />Z Media Suite</a>
-      <nav>
-        <a href="#features">Features</a><a href="./website/credits.html">Built with</a><a href="#privacy">Privacy</a
-        ><a href="https://github.com/TheOGZombiesRus/ZMediaSuite">GitHub</a>
-        <a class="navDemo" href="./website/demo.html">▶ Try demo</a>
-      </nav>
-    </header>
-    <main>
-      <div class="hero">
-        <img
-          src="./website/universe.png"
-          width="2172"
-          height="724"
-          alt="A zombie astronaut floating through a purple galaxy"
-        />
-        <small>By ZombiesRuS · Public preview · Beta 22</small>
-        <h1>Z Media Suite</h1>
-        <p>
-          Bring multilingual anime, movies and personal media together across
-          drives. Keep the original files, artwork and extras in their folders.
-        </p>
-        <div class="actions"><a class="cta try" href="./website/demo.html">▶ &nbsp;Try the live demo &nbsp;↗</a>
-        <a class="cta" href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">Downloads</a></div><span class="demoNote">Practice in your browser. No install, sign-in or drive access.</span>
-      </div>
-      <section id="features" class="features" aria-label="Features">
-        <div>
-          <small>01 / Match</small>
-          <h3>One show, many spellings</h3>
-          <p>
-            Find a title in English, Japanese or another language. Save a
-            spelling correction for next time.
-          </p>
-        </div>
-        <div>
-          <small>02 / Compare</small>
-          <h3>Keep the right cut</h3>
-          <p>
-            Compare copies of the same episode or movie installment by runtime,
-            bitrate, resolution and source. Mark the ones you want to keep.
-          </p>
-        </div>
-        <div>
-          <small>03 / Watch</small>
-          <h3>Pick up where you left off</h3>
-          <p>
-            Use your default player or the built-in viewer. Track rewatches,
-            viewing languages and completed episodes in a local profile. Play local soundtracks or open Spotify and SoundCloud separately.
-          </p>
-        </div>
-      </section>
-      <section id="start" class="split">
-        <h2>Start with a small collection</h2>
-        <div>
-          <p>
-            <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe">Full Setup x64 with FFmpeg</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/02-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Full.zip">Portable Full x64 · testing</a> · <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">All downloads and checksums</a>
-          </p>
-          <p><strong>Spotify users</strong> can open the app from Settings → Connections. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite.</p>
-          <p>This unsigned beta is for testing on backed-up files. <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/docs/Release-status.md">Test coverage and precautions</a></p>
-          <p>
-            On Windows 10 or 11, extract <strong>Windows x64 Full</strong>
-            for portable use with Python, offline catalogs and FFmpeg. Open
-            <strong>ZMediaSuite.exe</strong>. Full Setup installs for your Windows account. The desktop window uses
-            <a href="https://developer.microsoft.com/microsoft-edge/webview2/"
-              >Microsoft WebView2</a
-            >.
-          </p>
-          <p>
-            Start with <strong>Scan folders → Quick scan now</strong>. No library destination needed. To keep originals, choose <strong>Copy and verify</strong> in Settings → Storage. Check the title and destination before
-            choosing <strong>Sort ready</strong>. In Move mode, eligible local folders move
-            immediately. Turn off quick moves in Settings → General to preview
-            every transfer. Transfers to other drives and network shares require
-            confirmation.
-          </p>
-          <p>
-            <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/issues"
-              >Report an issue</a
-            >
-            with the revision number. Remove private details from diagnostics
-            first.
-          </p>
-        </div>
-      </section>
-      <section id="privacy" class="split">
-        <h2>What stays on your device</h2>
-        <div>
-          <p>
-            Choose <strong>Full offline mode</strong> in Setup or Settings to disable internet services. Local searches still work. Mounted drives and external players use their own connections.
-          </p>
-          <p>
-            Keep private folders outside your scan. Use <strong>Settings → Connections</strong> to launch Discord, Steam or Spotify. Website links are available if you need them.
-          </p>
-          <p>
-            Offline catalog derived from the
-            <a href="https://github.com/manami-project/anime-offline-database"
-              >Anime Offline Database</a
-            >
-            under ODbL 1.0. TVmaze data is licensed under CC BY-SA 4.0. This
-            product uses the TMDB API but is not endorsed or certified by TMDB.
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <a class="cta try" href="./website/demo.html">▶ &nbsp;Try the live demo &nbsp;↗</a>
-      <span>© 2026 TheOGZombiesRus · Universal sorting. Undead charm.</span
-      ><a
-        href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/LICENSE"
-        >Copyright and prior licenses</a
-      >
-    </footer>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Find missing episodes across languages, compare duplicate releases and keep your series in order. Try Z Media Suite in a browser or download the Windows preview.">
+<meta name="theme-color" content="#0b0e19">
+<link rel="icon" href="website/orbit.svg">
+<title>Z Media Suite · Find the missing episode</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0e19;--soft:#b8bfd5;--text:#f6f6ff;--mint:#79f1cb;--lav:#c0affe;--edge:#2b3146}
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif;margin:0}
+a{color:var(--mint);text-underline-offset:4px}a:hover{color:white}a:focus-visible,summary:focus-visible{outline:3px solid #ffc582;outline-offset:6px}
+main,header,footer{width:min(1240px,92%);margin:auto}
+header,nav,.actions,footer,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}header{min-height:84px;gap:15px}
+nav{gap:26px}nav a,.brand{font-weight:650;text-decoration:none;color:#c2c8de;font-size:14px}.brand{display:flex;align-items:center;gap:10px;color:white;font-size:19px;letter-spacing:-.4px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:14px 21px;line-height:1.3;font-size:16px;color:white;border:1px solid #68749c;text-decoration:none;font-weight:720;border-radius:11px;background:#111629}
+.btn:hover{border-color:var(--mint);background:#1d3043}.primary,.primary:hover{background:var(--mint);color:#092124;border-color:transparent;box-shadow:0 6px 28px #61e8bc22}.primary:hover{background:#a7ffdc}
+nav .btn{font-size:14px;padding:10px 17px}
+.hero{border:1px solid #33374e;border-radius:24px;overflow:hidden;position:relative;isolation:isolate;background:#0e1027}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090c20f5 0%,#090c20e0 27%,#090c2099 47%,#090c2022 58%,transparent 72%),url(website/universe.png) 70% center /cover}
+.hero .copy{padding:clamp(32px,5vw,72px);max-width:58%}
+.kicker{color:var(--lav);letter-spacing:.13em;font-size:12px;text-transform:uppercase;font-weight:750}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.045em}h1{font-size:clamp(43px,5vw,73px);margin:19px 0 20px;font-weight:780}
+h1 em{color:var(--mint);font-style:normal}.hero p{font-size:clamp(16px,1.4vw,19px);max-width:470px;color:#e1e4f4}
+.hero .actions{margin:30px 0 14px}.hero small{color:#bfc7dd;font-size:13px}
+.play{display:inline-block;border:7px solid transparent;border-right:0;border-left:11px solid currentColor}
+.feature{display:grid;grid-template-columns: .91fr 1.09fr;gap:6%;align-items:center;margin:64px 3.5%}
+h2{font-size:clamp(29px,3.25vw,46px);margin:10px 0 18px}p{color:var(--soft)}.feature p{margin-bottom:18px;max-width:470px}
+.example{background:#13182a;border:1px solid #30384f;border-radius:18px;padding:clamp(16px,2.3vw,30px)}
+.example small{color:var(--soft)}.example .line{margin-bottom:16px;font-size:14px}.pill{font-weight:700;color:#ffcf91;font-size:12px;padding:5px 10px;background:#392e2c;border-radius:30px}
+.ep{display:grid;grid-template-columns:45px minmax(0,1fr) auto;align-items:center;gap:8px;padding:12px 0;border-top:1px solid var(--edge);font-size:15px}
+.ep b{color:var(--lav);font-variant-numeric:tabular-nums}.ep.missing{color:#ffd291}.ep a{font-weight:650}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--edge);padding:28px 3.5%;gap:38px}
+h3{font-size:22px;margin:10px 0 12px}.strip p{font-size:15px}
+.downloads{padding:64px 3.5% 35px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 18px}
+.choice{display:flex;flex-direction:column;align-items:start;padding:clamp(20px,2.4vw,32px);background:#14192b;border:1px solid #313954;border-radius:18px}
+.choice:first-child{border-color:#396960;background:linear-gradient(120deg,#122d2c,#131a2b)}.choice p{flex:1;margin-bottom:20px}
+.resources{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:15px}.help{margin:6px 3.5% 58px}
+details{border-bottom:1px solid var(--edge);padding:16px 0}summary{cursor:pointer;font-weight:650}details p{max-width:865px;margin:14px 0 4px;line-height:1.7}
+footer{border-top:1px solid var(--edge);color:#939db6;font-size:13px;padding:28px 0 36px}footer nav{gap:16px}
+@media(max-width:970px){.hero .copy{max-width:63%}.hero:before{background-position:66% center}.hero p{max-width:385px}.hero .actions .btn{font-size:14px;padding:12px}.feature{gap:4%}.strip{gap:21px}}
+@media(max-width:760px){header{min-height:70px}.brand{font-size:16px}.brand img{width:31px;height:31px}nav{gap:10px}header nav a:not(.btn){display:none}
+.hero:before{bottom:auto;height:clamp(190px,57vw,340px);background:linear-gradient(0deg,#0e1027,transparent 31%),url(website/universe.png) 87% 51%/cover}
+.hero .copy{max-width:none;padding:clamp(176px,53vw,305px) 6% 28px}
+h1{font-size:clamp(34px,8.4vw,54px);margin-block:14px}.hero .actions{margin-top:22px}
+.feature,.strip,.choices{display:grid;grid-template-columns:1fr;gap:24px}.feature{margin-block:42px}
+.ep{grid-template-columns:30px minmax(0,1fr) auto;font-size:13px}.kicker{font-size:11px}.downloads{padding-block:38px 20px}.help{margin-bottom:40px}.resources{font-size:14px}}
+@media(max-width:420px){nav .btn{font-size:13px;padding:9px 12px}.hero .btn{width:100%}.hero small{display:block;text-align:center}.hero .actions{gap:9px}}
+</style>
+</head>
+<body>
+<header><a href="./" class="brand"><img src="website/orbit.svg" alt="" width="38" height="38">Z Media Suite</a>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#downloads">Downloads</a><a href="#privacy">Privacy</a><a href="https://github.com/TheOGZombiesRus/ZMediaSuite">GitHub</a><a class="btn primary" href="website/demo.html"><i class="play"></i>Try demo</a></nav></header>
+<main>
+<section class="hero"><div class="copy">
+<div class="kicker">Z Media Suite &nbsp; / &nbsp; Windows preview 22</div>
+<h1>Find the episode<br>you’re <em>missing.</em></h1>
+<p>Bring scattered anime and movies together across drives. Match titles in different languages, spot gaps and compare copies before you sort.</p>
+<div class="actions"><a class="btn primary" href="website/demo.html"><i class="play"></i>Try the live demo</a><a class="btn" href="#downloads">Get for Windows ↓</a></div>
+<small>Practice in your browser. No sign-in or drive access.</small>
+</div></section>
+<section class="feature" id="features">
+<div><div class="kicker">Multilingual matching</div><h2>One series.<br>Different filenames.</h2>
+<p>A group tag, another language or a different spelling can hide a match. Review the season and episode together before deciding what belongs.</p>
+<a href="website/demo.html">Try filling the gap in the demo →</a></div>
+<div class="example"><div class="line"><b>DanMachi &nbsp; · &nbsp; Example</b><span class="pill">IC &nbsp; 1 gap</span></div>
+<div class="ep"><b>01</b><span>DanMachi</span><small>1080p</small></div>
+<div class="ep missing"><b>02</b><span>Missing episode</span><a href="website/demo.html">Practice →</a></div>
+<div class="ep"><b>03</b><span lang="ja">ダンまち</span><small>720p</small></div>
+<div class="ep"><b>04</b><span lang="de">DanMachi · Folge 4</span><small>1080p</small></div></div>
+</section>
+<section class="strip"><div><div class="kicker">01 &nbsp; / &nbsp; Compare</div><h3>Check the same cut</h3><p>Compare runtime, resolution, bitrate and audio. Review movie numbers so a sequel stays separate.</p></div>
+<div><div class="kicker">02 &nbsp; / &nbsp; Organize</div><h3>Keep extras together</h3><p>Preview the destination and companions. Keep artwork, soundtracks and subtitles beside their release.</p></div>
+<div><div class="kicker">03 &nbsp; / &nbsp; Watch</div><h3>Pick up with friends</h3><p>Track episodes and rewatches by language. Sync playback of the same cut and vote on jumps in a room.</p></div></section>
+<section id="downloads" class="downloads">
+<div class="kicker">Public preview &nbsp; / &nbsp; 2.0.0-beta.22</div><h2>Choose your Windows edition</h2>
+<p>For Windows 10 or 11 x64 with <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a>. These preview builds are unsigned. Start with backed-up media.</p>
+<div class="choices">
+<div class="choice"><div class="kicker">Recommended &nbsp; / &nbsp; Regular use</div><h3>Full installer</h3><p>Install for your Windows account. Includes Python, offline catalogs, FFmpeg and FFprobe.</p><a class="btn primary" href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe">Download setup · 131 MiB</a></div>
+<div class="choice"><div class="kicker">Portable &nbsp; / &nbsp; Testing</div><h3>Full portable</h3><p>Extract the entire ZIP into a new folder and open ZMediaSuite.exe. Same video tools, no installation.</p><a class="btn" href="https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/02-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Full.zip">Download ZIP · 132 MiB</a></div>
+</div>
+<div class="resources"><a href="https://github.com/TheOGZombiesRus/ZMediaSuite/tree/main/Downloads">Light, x86 and checksums</a><a href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/docs/Maintenance.md">Upgrade guide</a><a href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/docs/Release-status.md">Test coverage</a></div>
+</section>
+<section id="privacy" class="help">
+<details open><summary>How do I scan without moving anything?</summary><p>Choose <strong>Preview every move</strong> in Guided setup. Open <strong>Scan folders → Add scan folder → Quick scan now</strong>. No destination is required. Check totals and exclusions before sorting. For your first transfer, use <strong>Settings → Storage → Copy and verify</strong>. Move mode can relocate eligible folders immediately.</p></details>
+<details><summary>Can I keep my library offline?</summary><p>Turn on Full offline mode in setup or Settings to disable the suite’s online services. Your local catalog still works. External players and mounted network drives manage their own connections. Keep passwords, accounts and private folders outside the selection.</p></details>
+<details><summary>What should I know about Spotify?</summary><p>Open Spotify separately through Settings → Connections. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite.</p></details>
+<details><summary>Where can I get help?</summary><p>Read the <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/docs/Rooms.md">watch room guide</a> or <a href="https://github.com/TheOGZombiesRus/ZMediaSuite/issues">report an issue</a> with your version and expected and actual counts. Leave out personal paths, credentials and raw logs.</p></details>
+<details><summary>Data sources and credits</summary><p>Offline catalog derived from the <a href="https://github.com/manami-project/anime-offline-database">Anime Offline Database</a> under ODbL 1.0. TVmaze data is licensed under CC BY-SA 4.0. This product uses the TMDB API but is not endorsed or certified by TMDB. See <a href="website/credits.html">Built with</a> for details.</p></details>
+</section>
+</main>
+<footer><a class="btn primary" href="website/demo.html"><i class="play"></i>Try the live demo</a><span>© 2026 TheOGZombiesRus · Universal sorting. Undead charm.</span><nav aria-label="Footer"><a href="website/credits.html">Built with</a><a href="https://github.com/TheOGZombiesRus/ZMediaSuite/blob/main/LICENSE">License</a></nav></footer>
+</body></html>
