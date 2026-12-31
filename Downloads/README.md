@@ -6,7 +6,7 @@ Standard 2.0.0 includes Python and the offline catalog. Use Windows 10 or 11 x64
 
 1. Extract the entire ZIP into an empty folder. Open **ZMediaSuite.exe**.
 2. Upgrading a previous portable copy? Before opening the new app, close the old copy, back up its data and run **Upgrade Portable.exe** from the new folder. [Upgrade guide](../docs/Maintenance.md)
-3. Quick scans work without a player. For scene checks, add [FFmpeg and FFprobe](https://ffmpeg.org/download.html) to PATH and restart the app.
+3. Quick scans work without a player. For scene checks, follow the [portable FFmpeg and FFprobe setup guide](../docs/Maintenance.md#set-up-ffmpeg).
 
 [First scan](../docs/Release-status.md) · [Wiki](https://github.com/TheOGZombiesRus/ZMediaSuite/wiki) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
 

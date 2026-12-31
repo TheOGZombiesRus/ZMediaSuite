@@ -18,6 +18,24 @@ Extract the ZIP to a new, empty folder. Close all copies. Run **Upgrade Portable
 
 Never unzip a portable edition over an installed copy. If you mixed them, preserve your profiles and repair Setup separately.
 
+## Set up FFmpeg
+
+Quick scans work without video tools. For scene comparisons and detailed track information in **Stable 31 portable on Windows x64**, use a matching pair of FFmpeg and FFprobe.
+
+1. Close Z Media Suite. Start at [FFmpeg's Windows downloads](https://ffmpeg.org/download.html#build-windows). For example, choose a **static** x64 build from [Gyan](https://www.gyan.dev/ffmpeg/builds/). Check the publisher's SHA-256. Extract the archive into a separate folder with [7-Zip](https://7-zip.org/) if needed.
+2. Open the folder containing **ZMediaSuite.exe**. If `runtime\ffmpeg` already exists, move just that subfolder to a safe backup outside the app. Leave **runtime** and its Python files in place.
+3. Create `runtime\ffmpeg\bin`. From the extracted build's **bin** folder, copy **ffmpeg.exe** and **ffprobe.exe** together. Check the final layout.
+
+```text
+ZMediaSuite.exe
+runtime\ffmpeg\bin\ffmpeg.exe
+runtime\ffmpeg\bin\ffprobe.exe
+```
+
+4. Reopen the app. Run a **Full** scan of the selected videos and try a scene comparison in **Inspector**. If detection fails, check for an extra version folder or a second **bin** folder. To roll back, close the app and restore the saved **ffmpeg** folder.
+
+Already have both tools on Windows PATH? Restart the app and try Inspector before copying anything. The portable pair takes priority for full scans.
+
 ## Remove
 
 Use Windows Installed apps to uninstall Setup editions. Profiles remain under your home folder in .zmediasuite. For portable versions use the maintenance menu to retire the old copy while keeping its data.
