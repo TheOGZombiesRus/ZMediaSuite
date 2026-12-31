@@ -2,7 +2,9 @@
 
 Use **Settings → Maintenance → Check for updates** to check GitHub and open the matching download.
 
-## Installed copy
+## Installed copy · older preview only
+
+Stable 31 is portable. Keep it in a fresh folder separate from installed copies. The following setup instructions apply only to older installers.
 
 1. Close all copies, including browser-mode servers. Back up irreplaceable files.
 2. Run the new Setup for the same architecture. Select **Start in full offline mode** if desired. Setup reuses your profiles and saves a separate profile backup under your home folder when installed data exists.

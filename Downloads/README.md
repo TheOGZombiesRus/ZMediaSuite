@@ -1,8 +1,18 @@
-# Windows downloads · Preview 22
+# Windows downloads
 
-[**Download Full Setup for Windows x64**](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe) · [Try the live demo first](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
+[**Download Stable 31 · Windows x64 portable**](https://github.com/TheOGZombiesRus/ZMediaSuite/raw/refs/heads/stable-31/Downloads/ZMediaSuite-2.0.0-Stable-31-Windows-x64-Portable.zip) · [SHA-256](https://github.com/TheOGZombiesRus/ZMediaSuite/raw/refs/heads/stable-31/Downloads/SHA256.txt) · [Try the demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
-For Windows 10 or 11 with [Microsoft WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). These unsigned previews include Python. Use a fresh folder for portable editions.
+Standard 2.0.0 includes Python and the offline catalog. Use Windows 10 or 11 x64 with [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). This build is unsigned.
+
+1. Extract the entire ZIP into an empty folder. Open **ZMediaSuite.exe**.
+2. Upgrading a previous portable copy? Before opening the new app, close the old copy, back up its data and run **Upgrade Portable.exe** from the new folder. [Upgrade guide](../docs/Maintenance.md)
+3. Quick scans work without a player. For scene checks, add [FFmpeg and FFprobe](https://ffmpeg.org/download.html) to PATH and restart the app.
+
+[First scan](../docs/Release-status.md) · [Wiki](https://github.com/TheOGZombiesRus/ZMediaSuite/wiki) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
+
+<details><summary>Archived preview 22 · legacy installers and compatibility options</summary>
+
+These are older previews. Keep them separate from Stable 31.
 
 | Download | Choose this for | FFmpeg |
 |---|---|---|
@@ -15,10 +25,4 @@ For Windows 10 or 11 with [Microsoft WebView2](https://developer.microsoft.com/m
 
 [Verify SHA-256](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/ZMediaSuite-v2.0.0-beta.22-SHA256.txt) · [Official FFmpeg downloads](https://ffmpeg.org/download.html) · [All release assets](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/tag/v2.0.0-beta.22)
 
-## First launch or upgrade
-
-Extract the entire portable ZIP. For a new library, open **ZMediaSuite.exe**. For an upgrade, close the old app and run **Upgrade Portable.exe** in the new copy before opening it. Keep the old copy until you verify your profiles.
-
-Choose **Preview every move** and try a backed-up folder. In Beta 22, open Spotify separately. Skip the playlist reader and never paste a Spotify token into the suite.
-
-[First scan](../docs/Release-status.md) · [Upgrade guide](../docs/Maintenance.md) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · [Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
+</details>

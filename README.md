@@ -4,9 +4,9 @@ Find missing episodes across languages and drives. Compare duplicates by runtime
 
 [![Try the live demo](website/try-live.svg)](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html)
 
-[**Get Full Setup for Windows x64**](https://github.com/TheOGZombiesRus/ZMediaSuite/releases/download/v2.0.0-beta.22/01-ZMediaSuite-v2.0.0-beta.22-Windows-x64-Setup.exe) · [Portable and other downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/)
+[**Download Stable 31 · Windows x64 portable**](https://github.com/TheOGZombiesRus/ZMediaSuite/raw/refs/heads/stable-31/Downloads/ZMediaSuite-2.0.0-Stable-31-Windows-x64-Portable.zip) · [All downloads](Downloads/) · [Website](https://theogzombiesrus.github.io/ZMediaSuite/) · [Wiki](https://github.com/TheOGZombiesRus/ZMediaSuite/wiki)
 
-**Public preview 22** · Windows 10 or 11 · Unsigned · [What has been tested](docs/Release-status.md)
+**2.0.0** · Windows 10 or 11 · Unsigned · [What has been tested](docs/Release-status.md)
 
 ## Find your first gap
 
@@ -19,8 +19,8 @@ Find missing episodes across languages and drives. Compare duplicates by runtime
 
 ## Continue watching
 
-Search for DanMachi in **Playlists** to try release order. Manage watch order under **Settings → Playback**. To sync a session, have everyone open the same cut and follow the [watch room guide](docs/Rooms.md).
+Select a series in **Playlists** to try release order. Manage watch order under **Settings → Playback**. To sync a session, have everyone open the same cut and follow the [watch room guide](docs/Rooms.md).
 
-> **Spotify in Beta 22** · Open Spotify separately from Settings → Connections. Skip the playlist reader and never paste a Spotify token into the suite.
+Compare selected episodes with **Watchlist with friends**. Review the selection before sharing.
 
 [Try the live demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) · [First scan and troubleshooting](docs/Release-status.md) · [Upgrades](docs/Maintenance.md) · [Connections](docs/Connections.md) · [Built with](https://theogzombiesrus.github.io/ZMediaSuite/website/credits.html) · [License](LICENSE)

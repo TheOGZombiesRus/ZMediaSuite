@@ -35,7 +35,7 @@ The Windows builds also contain [psutil](https://github.com/giampaolo/psutil) un
 
 [Ollama](https://ollama.com/) and [Qwen2.5](https://ollama.com/library/qwen2.5) are optional external software and model resources. No model weights or Ollama binaries are bundled. Review the selected model's license and publisher terms before using or redistributing it.
 
-The DanMachi series records in resources/catalog/series-v1.json use the same credited anime-offline-database release, with extra aliases and edition labels. The derived data follows the same ODbL terms.
+The series records in resources/catalog/series-v1.json use the same credited anime-offline-database release, with extra aliases and edition labels. The derived data follows the same ODbL terms.
 
 The community-v1.db derivative includes additional fields and source relationships from the same Anime Offline Database release. The same data terms apply.
 

@@ -4,7 +4,7 @@ Open **Settings → Connections** to launch Discord, Steam or Spotify using the 
 
 ## Spotify
 
-Use **Settings → Connections** to open Spotify separately. Skip the playlist reader in Beta 22. Never paste a Spotify token into Z Media Suite. Sign in and listen in Spotify. This shortcut is unofficial.
+Use **Settings → Connections** to open Spotify separately. Spotify playback stays in its own app. Never paste a Spotify token into Z Media Suite. Sign in and listen in Spotify. This shortcut is unofficial.
 
 ## MyAnimeList access tokens
 

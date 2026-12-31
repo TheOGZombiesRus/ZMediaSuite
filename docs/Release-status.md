@@ -1,6 +1,6 @@
 # Windows release status
 
-**Beta 22 is the latest public preview. No stable build is available.** The Windows packages are unsigned. [Try the browser demo](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html) without accessing your drives, or choose [Portable Full x64](../Downloads/) for testing.
+**Stable 31 · 2.0.0** is the Windows x64 portable release. The executables are unsigned. [Download Standard](../Downloads/) or [try the practice library](https://theogzombiesrus.github.io/ZMediaSuite/website/demo.html).
 
 ## Try a scan safely
 
@@ -11,7 +11,7 @@
 
 ## What has been checked
 
-In a controlled folder, Beta 22 counted 4,100 generated video entries and one image. A second pass found a newly added audio file. Separate tests checked overlapping folders, DVD structures and alternate audio formats. Results can vary with permissions, locks, exclusions and storage devices.
+The Stable 31 package passed a local quick scan of 4,004 synthetic file entries. The Preview 31 scan engine also completed repeated Windows scans of more than 4,000 videos. Those checks cover discovery and counting. They do not establish the accuracy of every title, frame comparison, transfer or hardware combination.
 
 If a count looks wrong, stop before sorting. Check manual scan exclusions and warnings, then try a smaller folder. When reporting an issue, include the build number, Windows version and expected and actual counts. Keep personal paths, screenshots, raw logs and credentials private.
 
